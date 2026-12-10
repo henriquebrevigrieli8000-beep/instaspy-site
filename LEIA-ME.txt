@@ -1,0 +1,24 @@
+INSTASPY — PROJETO DE DEMONSTRAÇÃO
+
+Arquivos do site:
+- index.html: página principal
+- styles.css e css/: estilos e layout responsivo
+- app.js: interações do formulário e das etapas da demonstração
+- fonts/: fontes locais
+- vercel.json: configuração para publicação na Vercel
+
+TESTAR LOCALMENTE
+1. Extraia o ZIP.
+2. Abra a pasta no VS Code.
+3. Execute com a extensão Live Server ou rode: npx serve .
+
+PUBLICAR NA VERCEL
+1. Envie o conteúdo desta pasta para um repositório GitHub.
+2. Na Vercel, importe o repositório.
+3. Framework Preset: Other; Build Command: vazio; Output Directory: .
+4. Clique em Deploy.
+
+OBSERVAÇÃO
+Esta versão é uma demonstração visual independente. Ela não acessa contas privadas,
+mensagens, senhas nem coleta dados do Instagram. A prévia exibida é ilustrativa.
+O formulário de contato é apenas demonstrativo e não envia dados para servidor.

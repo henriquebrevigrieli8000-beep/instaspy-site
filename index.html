@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b0f"><title>Consulta de perfil público</title>
+<meta name="description" content="Demonstração visual para consulta de informações públicas de perfil.">
+<link rel="preload" href="fonts/e4af272ccee01ff0-s.p.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/3d2a4db5c84fc034.css"><link rel="stylesheet" href="css/7cca8e2c5137bd71.css"><link rel="stylesheet" href="css/286091f33f9c4020.css"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="top-banner"><i></i> CONSULTA GRATUITA LIBERADA PARA VOCÊ</div>
+<main class="shell">
+  <section class="screen active" id="start">
+    <div class="ig-mark" aria-label="Ícone ilustrativo"><svg viewBox="0 0 48 48"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".65" stop-color="#d6249f"/><stop offset="1" stop-color="#285AEB"/></radialGradient></defs><rect x="1" y="1" width="46" height="46" rx="13" fill="url(#ig)"/><rect x="13" y="13" width="22" height="22" rx="7" fill="none" stroke="white" stroke-width="2.6"/><circle cx="24" cy="24" r="6" fill="none" stroke="white" stroke-width="2.6"/><circle cx="31.5" cy="16.5" r="1.7" fill="white"/></svg></div>
+    <div class="intro"><h1>Você ganhou uma consulta gratuita!</h1><p>Digite o @ de <b>um perfil público</b> para iniciar sua demonstração.</p></div>
+    <form id="profileForm" class="profile-form"><label class="user-input"><span>@</span><input id="username" autocomplete="off" autocapitalize="none" placeholder="Usuário do Instagram" maxlength="30" required></label><button class="primary" type="submit">Consultar perfil agora <span>→</span></button></form>
+    <p class="microcopy">A demonstração usa somente informações públicas. Não acessamos contas privadas, mensagens ou senhas.</p>
+  </section>
+  <section class="screen" id="confirm">
+    <div class="panel"><div class="eyebrow">PERFIL INFORMADO</div><h2>É esse o perfil que você procura?</h2><div class="avatar-wrap"><div class="avatar" id="avatar">@</div></div><div class="handle" id="handle">@usuario</div><p class="muted">Confira o nome de usuário antes de continuar.</p><button class="primary" id="confirmBtn">Sim, é esse perfil</button><button class="secondary" id="backBtn">Não, buscar outro</button></div>
+  </section>
+  <section class="screen" id="loading"><div class="loader-orb"></div><h2>Preparando sua demonstração</h2><p class="muted">Estamos organizando a prévia ilustrativa do perfil público.</p><div class="progress"><span id="progressBar"></span></div><div class="steps"><p class="done">✓ Validando o nome de usuário</p><p class="done">✓ Preparando a prévia visual</p><p id="lastStep">◌ Finalizando demonstração</p></div></section>
+  <section class="screen" id="result"><div class="result-head"><div class="avatar small" id="resultAvatar">@</div><div><b id="resultHandle">@usuario</b><small>Prévia ilustrativa · perfil público</small></div></div><div class="preview-grid"><div class="preview-tile tile-one"></div><div class="preview-tile tile-two"></div><div class="preview-tile tile-three"></div></div><div class="notice"><b>Esta é uma demonstração visual</b><p>Não copiamos conteúdo, não entramos em contas e não exibimos dados privados. Para ver publicações reais, abra o perfil diretamente na plataforma.</p></div><button class="primary" id="openInfo">Saiba mais</button><button class="secondary" id="restart">Consultar outro perfil</button></section>
+</main>
+<div class="modal-backdrop" id="modal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close" id="closeModal" aria-label="Fechar">×</button><div class="modal-icon">✦</div><h2 id="modalTitle">Receba informações da demonstração</h2><p class="muted">Deixe seus dados para receber contato sobre este projeto. O envio é demonstrativo e não gera cobrança.</p><form id="contactForm" class="contact-form"><input name="name" placeholder="Seu nome" required maxlength="80"><input name="email" type="email" placeholder="Seu e-mail" required><label class="consent"><input type="checkbox" required><span>Concordo em ser contatado sobre esta demonstração.</span></label><button class="primary" type="submit">Enviar solicitação</button></form><p class="form-status" id="formStatus" aria-live="polite"></p><small class="disclaimer">Não informe senha, código de acesso, CPF ou dados de pagamento.</small></section></div>
+<footer>DEMONSTRAÇÃO INDEPENDENTE · NÃO AFILIADA AO INSTAGRAM</footer>
+<script src="app.js"></script>
+</body></html>
